@@ -1,0 +1,16 @@
+# Linux Command Outputs
+# Run the following commands in your Linux terminal to populate this file with live outputs:
+#
+#   {
+#     echo "=== ls -la ~ ==="
+#     ls -la ~
+#     echo ""
+#     echo "=== ps aux | head -10 ==="
+#     ps aux | head -10
+#     echo ""
+#     echo "=== df -h ==="
+#     df -h
+#     echo ""
+#     echo "=== free -h ==="
+#     free -h
+#   } > Linux/commands_output.txt
