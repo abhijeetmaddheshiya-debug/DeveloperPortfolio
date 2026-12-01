@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abhijeet Maddheshiya | Developer Portfolio</title>
+  <style>
+    :root {
+      --bg: #0b1120;
+      --surface: #111827;
+      --surface-alt: #1e293b;
+      --border: #334155;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-soft: rgba(56, 189, 248, 0.14);
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top right, #172554 0%, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 2.5rem 1.25rem 4rem;
+    }
+    header {
+      background: linear-gradient(135deg, rgba(30, 41, 59, 0.9), rgba(15, 23, 42, 0.95));
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 2.25rem 2rem;
+      margin-bottom: 2rem;
+    }
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 0.25rem 0.7rem;
+      border-radius: 999px;
+      margin-bottom: 0.85rem;
+    }
+    h1 {
+      font-size: clamp(1.9rem, 4vw, 2.7rem);
+      line-height: 1.15;
+      margin-bottom: 0.45rem;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 1.05rem;
+      margin-bottom: 1.2rem;
+    }
+    .header-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+    .btn {
+      display: inline-block;
+      padding: 0.55rem 1.1rem;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.92rem;
+      text-decoration: none;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+    .btn:hover {
+      transform: translateY(-1px);
+      opacity: 0.92;
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: #082f49;
+    }
+    .btn-secondary {
+      background: var(--surface-alt);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    section {
+      background: rgba(17, 24, 39, 0.85);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.75rem;
+      margin-bottom: 1.5rem;
+    }
+    h2 {
+      font-size: 1.25rem;
+      margin-bottom: 0.9rem;
+      color: var(--text);
+      border-left: 3px solid var(--accent);
+      padding-left: 0.7rem;
+    }
+    p {
+      color: #cbd5e1;
+    }
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+    }
+    .badge {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      color: #e2e8f0;
+      padding: 0.4rem 0.85rem;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 500;
+    }
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1rem;
+    }
+    .card {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.25rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 0.9rem;
+    }
+    .card h3 {
+      font-size: 1.08rem;
+      margin-bottom: 0.4rem;
+      color: #f8fafc;
+    }
+    .card p {
+      font-size: 0.93rem;
+      color: var(--muted);
+    }
+    .card-link {
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 0.9rem;
+      text-decoration: none;
+    }
+    .card-link:hover {
+      text-decoration: underline;
+    }
+    .contact-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem 2rem;
+      list-style: none;
+    }
+    .contact-list a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .contact-list a:hover {
+      text-decoration: underline;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <span class="eyebrow">Full-Stack Specialization Track</span>
+      <h1>Abhijeet Maddheshiya</h1>
+      <p class="meta">K.R. Mangalam University &bull; BCA (AI &amp; DS) &bull; Batch 2026&ndash;2030 &bull; Roll No: 2601201038</p>
+      <div class="header-actions">
+        <a class="btn btn-primary" href="https://github.com/abhijeetmaddheshiya-debug/DeveloperPortfolio" target="_blank" rel="noopener noreferrer">View DeveloperPortfolio Repo</a>
+        <a class="btn btn-secondary" href="Portfolio/resume.pdf" target="_blank" rel="noopener noreferrer">View Resume (PDF)</a>
+      </div>
+    </header>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <p>
+        I am a Semester 1 BCA (Artificial Intelligence &amp; Data Science) student at K.R. Mangalam University passionate about Linux systems, shell automation, and web development. After participating in the Aarambhathon 2.0 Hackathon and building foundational projects with Python, HTML, CSS, JavaScript, and Bash, I am working toward a career as a Full-Stack Developer.
+      </p>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="badges">
+        <span class="badge">Python (Beginner)</span>
+        <span class="badge">HTML5</span>
+        <span class="badge">CSS3</span>
+        <span class="badge">JavaScript</span>
+        <span class="badge">Linux CLI</span>
+        <span class="badge">Bash Shell Scripting</span>
+        <span class="badge">Git &amp; GitHub</span>
+        <span class="badge">REST APIs (curl &amp; jq)</span>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="projects-grid">
+        <article class="card">
+          <div>
+            <h3>DeveloperPortfolio</h3>
+            <p>
+              Comprehensive engineering portfolio featuring Linux system documentation, binary conversion walkthroughs, automated Bash reporting &amp; backup scripts, REST API exploration with curl/jq, a technical resume, and a career roadmap.
+            </p>
+          </div>
+          <a class="card-link" href="https://github.com/abhijeetmaddheshiya-debug/DeveloperPortfolio" target="_blank" rel="noopener noreferrer">
+            Explore on GitHub &rarr;
+          </a>
+        </article>
+
+        <article class="card">
+          <div>
+            <h3>Aarambhathon 2.0 Hackathon</h3>
+            <p>
+              Collaborated during Aarambhathon 2.0 to design and prototype a team-built web/software concept under hackathon time constraints using HTML, CSS, JavaScript, Python, and Git.
+            </p>
+          </div>
+          <a class="card-link" href="https://github.com/abhijeetmaddheshiya-debug" target="_blank" rel="noopener noreferrer">
+            View GitHub Profile &rarr;
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <ul class="contact-list">
+        <li>GitHub: <a href="https://github.com/abhijeetmaddheshiya-debug" target="_blank" rel="noopener noreferrer">github.com/abhijeetmaddheshiya-debug</a></li>
+        <li>LinkedIn: <a href="https://www.linkedin.com/in/abhijeet-maddheshiya-278361417" target="_blank" rel="noopener noreferrer">linkedin.com/in/abhijeet-maddheshiya-278361417</a></li>
+        <li>Email: <a href="mailto:abhijeetmaddheshiya16@gmail.com">abhijeetmaddheshiya16@gmail.com</a></li>
+      </ul>
+    </section>
+
+    <footer>
+      Built by Abhijeet Maddheshiya &bull; Hosted on GitHub Pages
+    </footer>
+  </div>
+</body>
+</html>
