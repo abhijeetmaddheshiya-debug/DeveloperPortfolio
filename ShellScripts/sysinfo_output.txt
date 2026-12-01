@@ -1,0 +1,3 @@
+# Run in your Linux terminal to capture the live system report output:
+#   chmod +x ShellScripts/sysinfo.sh
+#   ./ShellScripts/sysinfo.sh > ShellScripts/sysinfo_output.txt
